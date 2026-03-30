@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Http\Resources;
+
+use Illuminate\Http\Request;
+use Illuminate\Http\Resources\Json\JsonResource;
+use Carbon\Carbon;
+
+class UserResource extends JsonResource
+{
+    /**
+     * Transform the resource into an array.
+     *
+     * @return array<string, mixed>
+     */
+    public function toArray(Request $request): array
+    {
+        return [
+            'id' => $this->id,
+            'name' => $this->username ?? $this->name,
+            'email' => $this->uemail,
+            'role_id' => $this->role_id,
+            'role' => $this->role,
+            'createdAt' => Carbon::create($this->joined_date)->toFormattedDateString(),
+        ];
+    }
+}

@@ -1,0 +1,186 @@
+@font-face {
+	font-family: 'Roboto';
+	src: local("Roboto Black Italic"), local("Roboto-BlackItalic"), url("../fonts/roboto/Robotoblackitalic.woff2") format("woff2"), url("../fonts/roboto/Robotoblackitalic.woff") format("woff"), url("../fonts/roboto/Robotoblackitalic.ttf") format("truetype");
+	font-weight: 900;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Italic.eot");
+	src: local("Cera Pro Italic"), local("CeraPro-Italic"), url("../fonts/CeraPro/CeraPro-Italic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Italic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Italic.ttf") format("truetype");
+	font-weight: normal;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Regular.eot");
+	src: local("Cera Pro Regular"), local("CeraPro-Regular"), url("../fonts/CeraPro/CeraPro-Regular.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Regular.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Regular.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-BlackItalic.eot");
+	src: local("Cera Pro Black Italic"), local("CeraPro-BlackItalic"), url("../fonts/CeraPro/CeraPro-BlackItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-BlackItalic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-BlackItalic.ttf") format("truetype");
+	font-weight: 900;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Light.eot");
+	src: local("Cera Pro Light"), local("CeraPro-Light"), url("../fonts/CeraPro/CeraPro-Light.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Light.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Light.ttf") format("truetype");
+	font-weight: 300;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-BoldItalic.eot");
+	src: local("Cera Pro Bold Italic"), local("CeraPro-BoldItalic"), url("../fonts/CeraPro/CeraPro-BoldItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-BoldItalic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-BoldItalic.ttf") format("truetype");
+	font-weight: bold;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Black.eot");
+	src: local("Cera Pro Black"), local("CeraPro-Black"), url("../fonts/CeraPro/CeraPro-Black.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Black.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Black.ttf") format("truetype");
+	font-weight: 900;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Medium.eot");
+	src: local("Cera Pro Medium"), local("CeraPro-Medium"), url("../fonts/CeraPro/CeraPro-Medium.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Medium.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Medium.ttf") format("truetype");
+	font-weight: 500;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Bold.eot");
+	src: local("Cera Pro Bold"), local("CeraPro-Bold"), url("../fonts/CeraPro/CeraPro-Bold.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Bold.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Bold.ttf") format("truetype");
+	font-weight: bold;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-Thin.eot");
+	src: local("Cera Pro Thin"), local("CeraPro-Thin"), url("../fonts/CeraPro/CeraPro-Thin.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-Thin.woff") format("woff"), url("../fonts/CeraPro/CeraPro-Thin.ttf") format("truetype");
+	font-weight: 100;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-MediumItalic.eot");
+	src: local("Cera Pro Medium Italic"), local("CeraPro-MediumItalic"), url("../fonts/CeraPro/CeraPro-MediumItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-MediumItalic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-MediumItalic.ttf") format("truetype");
+	font-weight: 500;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-LightItalic.eot");
+	src: local("Cera Pro Light Italic"), local("CeraPro-LightItalic"), url("../fonts/CeraPro/CeraPro-LightItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-LightItalic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-LightItalic.ttf") format("truetype");
+	font-weight: 300;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'Cera Pro';
+	src: url("../fonts/CeraPro/CeraPro-ThinItalic.eot");
+	src: local("Cera Pro Thin Italic"), local("CeraPro-ThinItalic"), url("../fonts/CeraPro/CeraPro-ThinItalic.eot?#iefix") format("embedded-opentype"), url("../fonts/CeraPro/CeraPro-ThinItalic.woff") format("woff"), url("../fonts/CeraPro/CeraPro-ThinItalic.ttf") format("truetype");
+	font-weight: 100;
+	font-style: italic
+}
+
+/* --main_color: #6a4ee1; */
+
+:root {
+	--main_color: #006aff;
+	--main_color_dark: #006aff;
+    --main_hover_color: #0252c1;
+	--main_hover_color_alt: #0252c1;
+    --secondary_color: #0252c1;
+    --main_warning_color: #ffc200;
+    --main_danger_color: #ff007e;
+    --main_success_color: #00e59e;
+    --color: #192646e6;
+    --border_color: #b9b9b9;
+	--bg_color: #0252c1;
+	--bg_color_2: #f9fafd;
+	--bg_color_3: #f9fafd;
+	--body_color: #ffffff;
+	--main_bg_color: rgba(106, 78, 225, 0.2);
+	--white_color: #ffffff;
+	--border_color_0_3:#ffffff4d;
+	--form_input_bg: #eef3fb;
+	--icon_bg: #006aff;
+	--icon_bg_2: #006aff;
+	--table_tr: #ffffff;
+	--table_body_bg: #eef3fb;
+	--table_border: rgba(106, 78, 225, 0.2);
+	--border_size: 0.1em;
+	--all_black: #192646cc;
+	--font_family: "Cera Pro";
+	--smart_color_1: #fff2fd;
+	--smart_color_2: #f9bfe5;
+	--smart_color_3: #dcf3ff;
+	--smart_color_4: #def2cb;
+	--editor_bg: rgb(236 240 245);
+	--editor_bg_dot_color: rgb(215 224 234);
+	--active_plan_bg: #006aff33;
+	--blue_black_color: #034087 /*#0252c1*/
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: var(--white_color);
+    box-shadow: inset 0 0 5px var(--white_color); 
+    /* border-radius: 10px; */
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: var(--main_color);
+    border-radius:0px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: var(--main_color); 
+}
+
+*:focus {
+    /* outline: none; */
+    outline-color: var(--main_color) !important;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	text-decoration: none;
+	outline: none;
+	border: none;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+	font-weight: 500;
+	/* font-family: var(--font_family); */
+}

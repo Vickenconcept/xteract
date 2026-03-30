@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.theme-btn-bg {
+    background: var(--Linear, linear-gradient(90deg, #FF80AE 0%, #CD89FF 100%));
+}
